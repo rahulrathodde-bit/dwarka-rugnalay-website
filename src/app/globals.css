@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* Green and gold come from the hospital brief and logo. White leads; gold is a small accent or a
+   button fill, and as text it is only used on dark green, in its lighter shade, to stay readable. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-mist: #f3f7f5;
+  --color-line: #dce2de;
+  --color-ink: #17211d;
+  --color-muted: #4f5b55;
+  --color-green: #006747;
+  --color-deep: #073b2d;
+  --color-mint: #e3f2ea;
+  --color-gold: #d4af37;
+  --color-gold-dark: #9a7614;
+  --color-gold-light: #f0dfa4;
+  --color-sky: #e4edfb; /* soft blue, next to mint */
+  --color-blue: #0b5c96; /* appointment popup accents */
+  --color-alert: #a3261b;
+  --color-alert-soft: #fcf3f1;
+  --font-sans: var(--font-latin), var(--font-devanagari), "Noto Sans Devanagari", system-ui, sans-serif;
+  --radius-card: 1.5rem;
+  --ease-calm: cubic-bezier(0.19, 1, 0.22, 1);
+  --container-page: 84rem;
+}
+
+@layer base {
+  :root { color-scheme: light; --header: 4.5rem; }
+  @media (min-width: 48rem) { :root { --header: 7.75rem; } }
+  html { scroll-padding-top: 7rem; }
+  /* Anek Devanagari looks smaller than Manrope at the same size. */
+  html:lang(hi), html:lang(mr) { font-size: 106.25%; }
+  body { background: var(--color-white); color: var(--color-ink); font-family: var(--font-sans); font-size: 1.0625rem; font-weight: 450; line-height: 1.6; overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; }
+  h1, h2 { font-weight: 500; letter-spacing: -0.033em; color: var(--color-deep); }
+  h1 { font-size: clamp(2.6rem, 1.5rem + 4vw, 5rem); line-height: 1.02; }
+  h2 { font-size: clamp(2.1rem, 1.4rem + 2.8vw, 3.9rem); line-height: 1.08; }
+  h3 { font-size: 1.1875rem; line-height: 1.35; font-weight: 600; }
+  @media (width < 360px) { h1 { font-size: 2.2rem; } }
+  p { text-wrap: pretty; }
+  /* Vowel signs above and below the line need more room in Devanagari. */
+  :lang(hi) h1, :lang(mr) h1 { font-size: clamp(2.3rem, 1.4rem + 3.3vw, 4.2rem); line-height: 1.26; letter-spacing: 0; }
+  :lang(hi) h2, :lang(mr) h2 { font-size: clamp(1.9rem, 1.3rem + 2.3vw, 3.3rem); line-height: 1.32; letter-spacing: 0; }
+  :lang(hi) h3, :lang(mr) h3 { line-height: 1.5; }
+  a, button, summary { -webkit-tap-highlight-color: transparent; }
+  button, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; border-radius: 0.375rem; }
+  ::selection { background: var(--color-gold-light); }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: var(--container-page); margin-inline: auto; padding-inline: clamp(1.125rem, 4vw, 2.5rem); }
+  /* The left edge of .wrap, for columns that run to the right edge of the screen. */
+  .edge { padding-inline: clamp(1.125rem, 4vw, 2.5rem); }
+  @media (min-width: 64rem) { .edge { padding-left: max(clamp(1.125rem, 4vw, 2.5rem), calc((100vw - var(--container-page)) / 2 + 2.5rem)); } }
+  .section { padding-block: clamp(4rem, 10vw, 9.5rem); }
+  /* The first section of a page runs up behind the clear header. */
+  .under-header { margin-top: calc(-1 * var(--header)); padding-top: var(--header); }
+  .soft { background: linear-gradient(120deg, #dcf1e6 0%, #e6f1f1 48%, #d9e6fb 100%); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.125rem; padding: 0.6rem 1.5rem; border-radius: 999px; border: 1.5px solid transparent; font-weight: 600; line-height: 1.3; text-align: center; transition: background-color 0.3s, border-color 0.3s, color 0.3s, background-size 0.6s var(--ease-calm); }
+  .btn svg { flex: none; }
+  .btn-green { background: linear-gradient(var(--color-deep), var(--color-deep)) 0 100% / 100% 0 no-repeat var(--color-green); color: #fff; }
+  .btn-green:hover { background-size: 100% 100%; }
+  .btn-gold { background: var(--color-gold); color: var(--color-ink); }
+  .btn-gold:hover { background: var(--color-gold-light); }
+  .btn-line { border-color: #a9bcb3; color: var(--color-green); background: transparent; }
+  .btn-line:hover { border-color: var(--color-green); background: var(--color-mint); }
+  .btn-light { border-color: rgb(255 255 255 / 0.55); color: #fff; }
+  .btn-light:hover { background: rgb(255 255 255 / 0.12); }
+  .link { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; font-weight: 600; color: var(--color-green); text-underline-offset: 0.35em; }
+  .link:hover { text-decoration: underline; }
+  .link svg { transition: transform 0.2s; }
+  .link:hover svg { transform: translateX(3px); }
+
+  .field { width: 100%; min-height: 3.125rem; padding: 0.65rem 0.95rem; border: 1px solid #85908a; border-radius: 0.875rem; background: #fff; color: var(--color-ink); font-size: 1.0625rem; line-height: 1.5; }
+  select.field { appearance: none; padding-right: 2.6rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23006747' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.85rem center; }
+  .field:hover { border-color: var(--color-green); }
+  .field:focus { outline: 3px solid rgb(0 103 71 / 0.2); outline-offset: 0; border-color: var(--color-green); }
+  .field[aria-invalid="true"] { border-color: var(--color-alert); background-color: var(--color-alert-soft); }
+}
+
+@layer utilities {
+  /* On load. `--i` sets the order. */
+  .rise { animation: rise 1.1s var(--ease-calm) calc(var(--i, 0) * 110ms) both; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+
+/* Headings come up word by word from behind their own line. The padding keeps vowel signs whole. */
+.word { display: inline-block; overflow: clip; padding: 0.22em 0.06em; margin: -0.22em -0.06em; vertical-align: top; }
+:lang(hi) .word, :lang(mr) .word { padding-block: 0.4em; margin-block: -0.4em; }
+.word > span { display: inline-block; transition: translate 1.1s var(--ease-calm) calc(var(--i, 0) * 45ms); }
+.words-in .word > span { animation: word 1.2s var(--ease-calm) calc(120ms + var(--i, 0) * 80ms) both; }
+@keyframes word { from { translate: 0 170%; } }
+
+/* On scroll: see components/Motion.tsx. */
+[data-reveal=""] { transition: opacity 1s ease-out, translate 1.2s var(--ease-calm); transition-delay: calc(var(--i, 0) * 80ms); }
+[data-reveal=""][data-out] { opacity: 0; translate: 0 3rem; transition: none; }
+[data-reveal="words"][data-out] .word > span { translate: 0 170%; transition: none; }
+@media print { [data-out], [data-out] * { opacity: 1 !important; translate: none !important; } }
+
+/* The heartbeat line draws itself once. */
+.pulse path { stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 3s cubic-bezier(0.5, 0, 0.2, 1) 0.2s; }
+[data-reveal="line"][data-out] path { stroke-dashoffset: 1; transition: none; }
+.pulse-in path { animation: draw 3.4s cubic-bezier(0.5, 0, 0.2, 1) 0.6s both; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+
+/* Tied to the scroll position itself; browsers without support show the still version. */
+@supports (animation-timeline: view()) {
+  .grow { animation: grow linear both; animation-timeline: view(); animation-range: entry 10% cover 48%; }
+  .drift { animation: drift linear both; animation-timeline: view(); }
+  .sink { animation: sink linear both; animation-timeline: scroll(); animation-range: 0 100vh; }
+}
+@keyframes grow { from { clip-path: inset(9% 11% round 2.5rem); } to { clip-path: inset(0 round 0); } }
+@keyframes drift { from { transform: translateY(-6%) scale(1.14); } to { transform: translateY(6%) scale(1.14); } }
+@keyframes sink { to { transform: translateY(7%); } }
+
+/* A row that fills with colour from the left. */
+.fill { background: linear-gradient(var(--fill, var(--color-mint)), var(--fill, var(--color-mint))) 0 0 / 0 100% no-repeat; transition: background-size 0.7s var(--ease-calm), padding 0.7s var(--ease-calm); }
+.fill:hover, .fill:focus-visible { background-size: 100% 100%; }
+.swipe { scrollbar-width: none; }
+.swipe::-webkit-scrollbar { display: none; }
+
+details::details-content { block-size: 0; opacity: 0; overflow: clip; transition: block-size 0.5s var(--ease-calm), opacity 0.4s, content-visibility 0.5s allow-discrete; }
+details[open]::details-content { block-size: auto; opacity: 1; }
+
+/* Quick appointment popup */
+.quick { box-shadow: 0 40px 90px -20px rgb(0 40 28 / 0.6); }
+.quick::backdrop { background: rgb(0 45 31 / 0.62); }
+.quick[open] { animation: rise 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.quick[open]::backdrop { animation: fade 0.3s ease-out; }
+.quick .field { min-height: 2.875rem; padding-block: 0.5rem; }
+html:has(.quick[open]) { overflow: hidden; scrollbar-gutter: stable; }
+@keyframes fade { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; interpolate-size: allow-keywords; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after, ::backdrop { animation: none !important; transition: none !important; }
+}

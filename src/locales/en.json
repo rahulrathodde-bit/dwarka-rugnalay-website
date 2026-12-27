@@ -1,0 +1,558 @@
+{
+  "ui": {
+    "brand": "Dwarka Rugnalay",
+    "place": "Pusad, Yavatmal",
+    "skip": "Skip to main content",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "quickNav": "Quick contact",
+    "language": "Language",
+    "chooseLanguage": "Choose language",
+    "logoAlt": "Dwarka Rugnalay logo",
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "doctor": "Our Doctor",
+      "services": "Medical Services",
+      "treatments": "Treatments",
+      "appointment": "Book Appointment",
+      "contact": "Contact Us"
+    },
+    "whatsapp": {
+      "title": "WhatsApp the hospital",
+      "sub": "Choose a number to start a chat.",
+      "reception": "Reception",
+      "other": "Other contact number",
+      "close": "Close"
+    },
+    "cta": {
+      "book": "Book an Appointment",
+      "bookShort": "Book",
+      "call": "Call the Hospital",
+      "callShort": "Call",
+      "whatsapp": "WhatsApp",
+      "directions": "Get Directions",
+      "services": "Explore Our Services",
+      "allServices": "See all medical services",
+      "allTreatments": "See all treatments",
+      "profile": "View full profile",
+      "contact": "Contact the Hospital"
+    },
+    "review": {
+      "bar": "Review copy, not yet public. Items marked “To be confirmed” are waiting for the hospital.",
+      "chip": "To be confirmed"
+    },
+    "ambulance": "Ambulance: 108 or 112"
+  },
+  "form": {
+    "required": "Required",
+    "name": "Patient name",
+    "contactName": "Your name",
+    "mobile": "Mobile number",
+    "mobileHint": "10-digit Indian mobile number",
+    "age": "Age",
+    "gender": "Gender",
+    "genderOptions": {
+      "female": "Female",
+      "male": "Male",
+      "other": "Other",
+      "undisclosed": "Prefer not to say"
+    },
+    "date": "Preferred date",
+    "time": "Preferred time",
+    "timeHint": "The hospital will tell you the exact time.",
+    "timeOptions": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "any": "Any time"
+    },
+    "reason": "Reason for consultation",
+    "reasonHint": "A few words are enough. Please do not send reports or full medical history here.",
+    "language": "Preferred language",
+    "message": "Your message",
+    "select": "Select",
+    "consent": "I agree that Dwarka Rugnalay may use these details to contact me about this request.",
+    "privacyTitle": "How your details are used",
+    "privacy": "Your details are used only to contact you about this request. They are not used for advertising. You can call the hospital to ask for them to be corrected or deleted.",
+    "submitAppointment": "Submit Appointment Request",
+    "submitContact": "Send Message",
+    "sending": "Sending…",
+    "summary": "Please correct the marked fields.",
+    "errors": {
+      "nameRequired": "Enter the name.",
+      "nameInvalid": "Enter a name between 2 and 80 characters.",
+      "mobileRequired": "Enter a mobile number.",
+      "mobileInvalid": "Enter a valid 10-digit mobile number starting with 6, 7, 8 or 9.",
+      "ageRequired": "Enter the patient’s age.",
+      "ageInvalid": "Enter an age between 0 and 120.",
+      "genderRequired": "Select a gender option.",
+      "dateRequired": "Choose a preferred date.",
+      "dateInvalid": "Choose a date from today up to 90 days ahead.",
+      "timeRequired": "Choose a preferred time.",
+      "reasonRequired": "Enter the reason for consultation.",
+      "reasonInvalid": "Keep the reason between 3 and 500 characters.",
+      "languageRequired": "Choose a preferred language.",
+      "messageRequired": "Enter your message.",
+      "messageInvalid": "Keep the message between 3 and 500 characters.",
+      "consentRequired": "Please agree so that the hospital can contact you."
+    },
+    "result": {
+      "receivedTitle": "Request received",
+      "receivedBody": "This is not a confirmed appointment yet. The hospital will contact you on your mobile number to confirm.",
+      "messageReceivedBody": "The hospital has received your message and will contact you on your mobile number.",
+      "reference": "Reference: {{reference}}",
+      "failedTitle": "Your request could not be sent",
+      "failedBody": "Please check your connection and try again, or call the hospital.",
+      "limitedBody": "Too many attempts. Please wait a few minutes and try again, or call the hospital.",
+      "another": "Fill in another request"
+    },
+    "whatsapp": {
+      "submit": "Continue on WhatsApp",
+      "note": "WhatsApp will open with these details written. Press send there to reach the hospital.",
+      "title": "Now press send in WhatsApp",
+      "body": "The hospital gets your details only after you press send in WhatsApp.",
+      "sendFirst": "Open WhatsApp for reception",
+      "sendSecond": "Then send it to our second number too",
+      "openAgain": "Opened. Tap to open again",
+      "after": "Your appointment is fixed only after the hospital confirms the time.",
+      "edit": "Change my details",
+      "requestHeading": "Appointment request: Dwarka Rugnalay",
+      "messageHeading": "Website message: Dwarka Rugnalay"
+    }
+  },
+  "quick": {
+    "title": "Welcome to Dwarka Rugnalay",
+    "sub": "Your Health, Our Priority. Book an Appointment or Submit Your Enquiry.",
+    "emergency": "Emergency: 108 or 112 · Hospital:",
+    "close": "Close",
+    "skip": "Skip for Now",
+    "name": "Patient full name",
+    "namePlaceholder": "For example, Sunita Pawar",
+    "mobilePlaceholder": "10-digit number",
+    "service": "Medical service",
+    "serviceAny": "Not sure, please guide me",
+    "date": "Preferred date",
+    "time": "Preferred time",
+    "message": "Message or symptoms",
+    "messagePlaceholder": "Briefly, how can we help?",
+    "optional": "optional",
+    "submit": "Book Appointment",
+    "consent": "By pressing Book Appointment you agree that the hospital may use these details to contact you about this request. They are not used for advertising.",
+    "successTitle": "Thank you!",
+    "success": "Your appointment request has been received. Our hospital team will contact you shortly.",
+    "successNote": "Your appointment is fixed only after the hospital confirms the time.",
+    "done": "Continue to website"
+  },
+  "footer": {
+    "about": "Patient-focused medical care in Pusad, Yavatmal, Maharashtra.",
+    "pages": "Pages",
+    "contact": "Contact",
+    "rights": "© {{year}} Dwarka Rugnalay. All rights reserved.",
+    "disclaimer": "Website content is for informational purposes only and is not a substitute for professional medical consultation.",
+    "photos": "Photographs other than the doctor’s portrait are illustrative."
+  },
+  "hospital": {
+    "name": "Dwarka Rugnalay",
+    "address": "Near Union Bank of India, behind Shani Mandir, Pusad, Yavatmal, Maharashtra, India",
+    "landmark": "Near Union Bank of India, behind Shani Mandir",
+    "phoneLabel": "Reception",
+    "otherPhoneLabel": "Other contact number",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "emergency": "In a life-threatening emergency, call 108 or 112 for an ambulance."
+  },
+  "doctor": {
+    "name": "Dr. Pavan Vishnu Chavhan",
+    "role": "Founder & Director – Dwarka Rugnalay",
+    "degrees": "MBBS, MD (General Medicine)",
+    "regLabel": "Registration number",
+    "words": [
+      "I am Dr. Pavan V. Chavhan, an MBBS graduate and MD in General Medicine from Sion Hospital, Mumbai. I am a physician with a strong interest in clinical medicine, patient care, and community health services.",
+      "My professional journey is driven by a commitment to providing ethical, evidence-based, and compassionate medical care, particularly to people in rural and underserved communities.",
+      "Currently, I am working towards establishing and developing Dwarka Rugnalay, Pusad, with a vision of providing accessible and affordable healthcare services, including outpatient care, inpatient facilities, and critical care services.",
+      "Beyond clinical practice, I believe in continuous learning, professional development, preventive healthcare, and social responsibility. I aspire to contribute meaningfully to the medical profession while building a healthcare institution based on trust, quality, and patient satisfaction."
+    ],
+    "mottoLabel": "My guiding philosophy",
+    "motto": "One Patient, One Smile."
+  },
+  "facilities": {
+    "icu": {
+      "name": "3-Bed ICU",
+      "desc": "Three intensive care beds for patients who need close, continuous medical attention."
+    },
+    "special": {
+      "name": "Special Rooms",
+      "desc": "Separate rooms for patients who need admission and prefer more privacy."
+    },
+    "sharing": {
+      "name": "Sharing Rooms",
+      "desc": "Shared rooms for patients admitted for treatment and observation."
+    },
+    "monitor": {
+      "name": "Cardiac Multipara Monitor",
+      "desc": "Shows heart rhythm, pulse, blood pressure and oxygen level together on one screen."
+    },
+    "defibrillator": {
+      "name": "Defibrillator",
+      "desc": "Delivers a controlled electric shock to treat certain dangerous heart rhythms."
+    },
+    "glucometer": {
+      "name": "Glucometer",
+      "desc": "Measures blood sugar from a small drop of blood."
+    },
+    "ecg": {
+      "name": "ECG",
+      "desc": "A painless test that records the electrical activity of the heart."
+    },
+    "nebulizer": {
+      "name": "Nebulizer",
+      "desc": "Turns medicine into a fine mist that can be breathed straight into the lungs."
+    },
+    "oximeter": {
+      "name": "Pulse Oximeter",
+      "desc": "A clip on the finger that checks blood oxygen level and pulse."
+    }
+  },
+  "treatments": {
+    "heart": {
+      "name": "Heart Disease",
+      "desc": "Conditions that affect the heart and its blood vessels. Early assessment helps in deciding the right care.",
+      "signs": [
+        "Chest pain, pressure or tightness",
+        "Breathlessness on walking or lying down",
+        "Unusual or irregular heartbeat"
+      ]
+    },
+    "diabetes": {
+      "name": "Diabetes",
+      "desc": "Blood sugar stays higher than it should. Regular checks, food, activity and medicines all play a part in managing it.",
+      "signs": [
+        "Passing urine often and feeling very thirsty",
+        "Unexplained weight loss or tiredness",
+        "Wounds that heal slowly"
+      ]
+    },
+    "bp": {
+      "name": "High Blood Pressure",
+      "desc": "Often has no symptoms, yet over time it can harm the heart, brain and kidneys. Measuring it is the only way to know.",
+      "signs": [
+        "Repeated high readings",
+        "Severe headache or blurred vision",
+        "A family history of high blood pressure"
+      ]
+    },
+    "asthma": {
+      "name": "Asthma",
+      "desc": "The airways become narrow and swollen, which makes breathing difficult. Treatment aims to keep it under control.",
+      "signs": [
+        "Wheezing or a whistling sound",
+        "Cough that is worse at night or early morning",
+        "Needing an inhaler more often than usual"
+      ]
+    },
+    "kidney": {
+      "name": "Kidney Disorders",
+      "desc": "The kidneys filter waste from the blood. Problems can develop quietly, especially with diabetes or high blood pressure.",
+      "signs": [
+        "Swelling of the feet or face",
+        "Change in the amount or colour of urine",
+        "Constant tiredness or loss of appetite"
+      ]
+    },
+    "liver": {
+      "name": "Liver Diseases",
+      "desc": "Infection, alcohol, fat build-up and some medicines can affect the liver. The cause guides the treatment.",
+      "signs": [
+        "Yellow eyes or skin",
+        "Dark urine",
+        "Pain or swelling in the abdomen"
+      ]
+    },
+    "paralysis": {
+      "name": "Paralysis",
+      "desc": "Sudden weakness is often caused by a stroke, when blood flow to part of the brain is interrupted. Every minute matters.",
+      "signs": [
+        "Face drooping, arm weakness or slurred speech: go to hospital immediately",
+        "Note the time the symptoms began",
+        "Do not give food, water or medicines by mouth"
+      ]
+    },
+    "poisoning": {
+      "name": "Poisoning",
+      "desc": "Swallowing, breathing in or touching pesticides, chemicals or too much medicine can be dangerous even before symptoms appear.",
+      "signs": [
+        "Go to hospital immediately, even if the person seems well",
+        "Do not make the person vomit",
+        "Bring the bottle or packet with you"
+      ]
+    },
+    "snake": {
+      "name": "Snake Bite",
+      "desc": "Treat every snake bite as an emergency. Reaching a hospital quickly is the most important step.",
+      "signs": [
+        "Keep the person calm and the bitten limb still",
+        "Remove rings, bangles and tight clothing",
+        "Do not cut, suck or tightly tie the bite, and do not try to catch the snake"
+      ]
+    },
+    "meningitis": {
+      "name": "Brain Fever (Meningitis)",
+      "desc": "An infection or swelling around the brain. It can become serious within hours and needs urgent assessment.",
+      "signs": [
+        "High fever with severe headache or stiff neck",
+        "Confusion, drowsiness or fits",
+        "In babies: refusing feeds, or unusual sleepiness"
+      ]
+    }
+  },
+  "home": {
+    "title": "Compassionate Healthcare. Trusted Medical Care.",
+    "sub": "Providing accessible, patient-focused healthcare services in Pusad, Yavatmal.",
+    "quickTitle": "How can we help you today?",
+    "quick": {
+      "call": "Speak to the hospital",
+      "book": "Request a visit online",
+      "whatsapp": "Send a message",
+      "directions": "Near Union Bank of India, Pusad"
+    },
+    "doctorTitle": "Meet your doctor",
+    "servicesTitle": "Hospital services",
+    "servicesSub": "Consultation, tests and admission under one roof.",
+    "facilitiesTitle": "Facilities at the hospital",
+    "facilitiesSub": "Equipment and rooms available at Dwarka Rugnalay.",
+    "treatmentsTitle": "Conditions we treat",
+    "treatmentsSub": "Choose a condition to read more and learn when to see a doctor.",
+    "whyTitle": "Why choose Dwarka Rugnalay?",
+    "whySub": "Good care begins with being heard, understanding your condition and knowing what happens next.",
+    "contactTitle": "Visit or call us",
+    "monitorAlt": "A patient monitor showing heart rhythm, pulse and oxygen level",
+    "find": {
+      "label": "Search conditions, services and facilities",
+      "placeholder": "Search your symptom",
+      "button": "Search",
+      "none": "Nothing found. Please call the hospital and ask."
+    },
+    "groups": {
+      "treatment": "Condition",
+      "service": "Service",
+      "facility": "Facility"
+    },
+    "familyAlt": "A mother and daughter laughing together on a sofa",
+    "ecgAlt": "An ECG printout",
+    "bpAlt": "A blood pressure monitor on a patient’s arm",
+    "portraitAlt": "Portrait of Dr. Pavan Vishnu Chavhan",
+    "faqTitle": "Questions patients ask",
+    "faqSub": "If your question is not here, please call us.",
+    "faq": [
+      {
+        "q": "How do I book an appointment?",
+        "a": "Use the Book Appointment button and give your name and mobile number, or call the hospital."
+      },
+      {
+        "q": "Is my appointment confirmed when I send the form?",
+        "a": "Not yet. The hospital will call or message you. Your appointment is fixed only after the hospital confirms the time."
+      },
+      {
+        "q": "What should I bring?",
+        "a": "Bring earlier reports, prescriptions and the medicines you take now."
+      },
+      {
+        "q": "What should I do in an emergency?",
+        "a": "Call 108 or 112 for an ambulance, or go to the nearest hospital. Please do not wait for a reply to an online request."
+      }
+    ]
+  },
+  "services": {
+    "consult": {
+      "name": "General Medicine Consultation",
+      "desc": "See a physician for fever, infections, long-term illness or symptoms you are worried about."
+    },
+    "heart": {
+      "name": "Heart-Related Care",
+      "desc": "Assessment of chest discomfort, blood pressure and heart rhythm, with ECG available."
+    },
+    "icu": {
+      "name": "Intensive Care",
+      "desc": "A 3-bed ICU with a cardiac multipara monitor and defibrillator for patients who need close attention."
+    },
+    "admission": {
+      "name": "Admission and Rooms",
+      "desc": "Special and sharing rooms for patients who need to stay in hospital."
+    },
+    "monitoring": {
+      "name": "Tests and Monitoring",
+      "desc": "ECG, blood sugar and oxygen checks, and nebulizer support."
+    }
+  },
+  "why": {
+    "care": {
+      "name": "Patient-centered care",
+      "desc": "Your concerns and questions guide every consultation."
+    },
+    "consult": {
+      "name": "Medical consultation",
+      "desc": "Consult a doctor qualified in MD (General Medicine)."
+    },
+    "facilities": {
+      "name": "Available facilities",
+      "desc": "ICU, monitoring, ECG and rooms at the same hospital."
+    },
+    "access": {
+      "name": "Accessibility",
+      "desc": "Care close to home for Pusad and nearby villages, with information in three languages."
+    },
+    "professional": {
+      "name": "Professional healthcare",
+      "desc": "Clear explanations and respect for your privacy."
+    }
+  },
+  "about": {
+    "title": "About Dwarka Rugnalay",
+    "lead": "Welcome to Dwarka Rugnalay, a healthcare facility located in Pusad, Yavatmal, Maharashtra. Our aim is to provide accessible, patient-focused medical care with compassion, professionalism and trust.",
+    "body": "Dwarka Rugnalay is committed to serving the local community through medical consultation, available healthcare facilities and treatment services.",
+    "imageAlt": "A doctor and a patient talking across a desk",
+    "founderLead": "Meet Dr. Pavan Vishnu Chavhan, Founder and Director of Dwarka Rugnalay, Pusad.",
+    "founderBody": "Under his leadership, Dwarka Rugnalay strives to provide reliable and accessible medical care to the community of Pusad and surrounding areas.",
+    "approachTitle": "Our medical approach",
+    "approachSub": "What you can expect when you come to us.",
+    "approach": [
+      {
+        "name": "Listen",
+        "desc": "We begin with your symptoms, history and concerns."
+      },
+      {
+        "name": "Examine",
+        "desc": "The doctor examines you and suggests tests only when they are needed."
+      },
+      {
+        "name": "Explain",
+        "desc": "You hear what the findings mean and what the choices are, in a language you are comfortable with."
+      },
+      {
+        "name": "Treat and follow up",
+        "desc": "Treatment is planned with you, along with when to return."
+      }
+    ],
+    "facilitiesTitle": "Hospital facilities",
+    "careTitle": "Patient-centered care",
+    "careBody": "Illness is stressful for the patient and the whole family. We aim to make each visit easier through kindness, clear information and respect.",
+    "care": [
+      {
+        "name": "Compassion",
+        "desc": "Patients and families are treated with patience and dignity."
+      },
+      {
+        "name": "Professionalism",
+        "desc": "Decisions are based on medical need and explained openly."
+      },
+      {
+        "name": "Accessibility",
+        "desc": "Information in English, Hindi and Marathi, and a hospital you can reach by phone."
+      }
+    ]
+  },
+  "profile": {
+    "title": "Dr. Pavan Vishnu Chavhan",
+    "introTitle": "Introduction",
+    "backgroundTitle": "Professional background",
+    "background": [
+      "General Physician",
+      "MD in General Medicine, Sion Hospital, Mumbai",
+      "Founder & Director, Dwarka Rugnalay, Pusad"
+    ],
+    "expertiseTitle": "Medical expertise",
+    "expertise": [
+      "General Medicine",
+      "Heart-related care"
+    ],
+    "expertiseBody": "Dr. Chavhan sees patients with long-term conditions such as diabetes and high blood pressure, and with illnesses that need hospital care.",
+    "qualificationsTitle": "Qualifications",
+    "qualifications": [
+      {
+        "name": "MBBS",
+        "desc": "Bachelor of Medicine and Bachelor of Surgery"
+      },
+      {
+        "name": "MD (General Medicine)",
+        "desc": "Postgraduate degree in General Medicine"
+      }
+    ],
+    "consultTitle": "Consult Dr. Chavhan",
+    "consultBody": "Request an appointment online or call the hospital to arrange a visit."
+  },
+  "servicesPage": {
+    "title": "Medical services and facilities",
+    "sub": "What is available at Dwarka Rugnalay, Pusad, and what each facility is used for.",
+    "roomsTitle": "Intensive care and rooms",
+    "equipmentTitle": "Monitoring and equipment",
+    "servicesTitle": "Our services",
+    "note": "Not sure which service you need? Call the hospital and describe the problem."
+  },
+  "treatmentsPage": {
+    "title": "Treatments",
+    "sub": "Simple information about the conditions treated at Dwarka Rugnalay.",
+    "urgentTitle": "Do not wait with these",
+    "urgentSub": "These conditions can become life-threatening quickly. Go to the nearest hospital, or call 108 or 112 for an ambulance.",
+    "ongoingTitle": "Illnesses that need regular care",
+    "ongoingSub": "Regular check-ups help to find problems early.",
+    "do": "What to do",
+    "see": "See a doctor if you notice"
+  },
+  "appointmentPage": {
+    "title": "Book an appointment",
+    "sub": "Send your preferred date and time. The hospital will contact you to confirm.",
+    "stepsTitle": "What happens next",
+    "steps": [
+      "You send the request with your preferred date and time.",
+      "The hospital calls or messages you on your mobile number.",
+      "Your appointment is fixed only after the hospital confirms it."
+    ],
+    "bring": "Please bring earlier reports, prescriptions and the medicines you take now.",
+    "preferCall": "Prefer to talk?"
+  },
+  "contactPage": {
+    "title": "Contact us",
+    "sub": "Call for appointments and questions, or send a message.",
+    "addressTitle": "Address",
+    "mapTitle": "Map",
+    "formTitle": "Send a message",
+    "formSub": "For general questions. Please do not use this form in an emergency."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page may have moved. You can go to the homepage or call the hospital.",
+    "home": "Go to homepage"
+  },
+  "seo": {
+    "home": {
+      "title": "Dwarka Rugnalay Pusad | Hospital in Pusad, Yavatmal",
+      "desc": "Dwarka Rugnalay is a hospital in Pusad, Yavatmal led by Dr. Pavan Vishnu Chavhan, MD (General Medicine). See services and request an appointment."
+    },
+    "about": {
+      "title": "About Dwarka Rugnalay | Dwarka Hospital, Pusad",
+      "desc": "Learn about Dwarka Rugnalay in Pusad, Yavatmal, its founder and director Dr. Pavan Vishnu Chavhan, and its patient-centered approach to care."
+    },
+    "doctor": {
+      "title": "Dr. Pavan Vishnu Chavhan | General Physician in Pusad",
+      "desc": "Profile of Dr. Pavan Vishnu Chavhan, MBBS, MD (General Medicine), Founder and Director of Dwarka Rugnalay, Pusad."
+    },
+    "services": {
+      "title": "Medical Services, ICU and ECG in Pusad | Dwarka Rugnalay",
+      "desc": "3-bed ICU, special and sharing rooms, cardiac multipara monitor, defibrillator, ECG, nebulizer and more at Dwarka Rugnalay, Pusad."
+    },
+    "treatments": {
+      "title": "Treatments | General Medicine in Pusad | Dwarka Rugnalay",
+      "desc": "Information on heart disease, diabetes, high blood pressure, asthma, paralysis, snake bite, poisoning, kidney and liver conditions."
+    },
+    "appointment": {
+      "title": "Book an Appointment | Doctor in Pusad | Dwarka Rugnalay",
+      "desc": "Request an appointment with Dr. Pavan Vishnu Chavhan at Dwarka Rugnalay, Pusad. The hospital will contact you to confirm the time."
+    },
+    "contact": {
+      "title": "Contact Dwarka Rugnalay | Hospital in Pusad, Yavatmal",
+      "desc": "Call Dwarka Rugnalay on 93098 30092, get directions or send a message. Pusad, Yavatmal, Maharashtra, India."
+    }
+  }
+}

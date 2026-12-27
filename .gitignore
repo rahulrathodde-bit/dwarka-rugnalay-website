@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+preview
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+.vercel
+.DS_Store
+docs/BEFORE-LAUNCH.md
