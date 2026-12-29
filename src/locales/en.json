@@ -13,7 +13,7 @@
     "nav": {
       "home": "Home",
       "about": "About Us",
-      "doctor": "Our Doctor",
+      "doctor": "Our Doctors",
       "services": "Medical Services",
       "treatments": "Treatments",
       "appointment": "Book Appointment",
@@ -151,7 +151,7 @@
     "contact": "Contact",
     "rights": "© {{year}} Dwarka Rugnalay. All rights reserved.",
     "disclaimer": "Website content is for informational purposes only and is not a substitute for professional medical consultation.",
-    "photos": "Photographs other than the doctor’s portrait are illustrative."
+    "photos": "Photographs other than the doctors’ portraits are illustrative."
   },
   "hospital": {
     "name": "Dwarka Rugnalay",
@@ -317,7 +317,7 @@
       "whatsapp": "Send a message",
       "directions": "Near Union Bank of India, Pusad"
     },
-    "doctorTitle": "Meet your doctor",
+    "doctorTitle": "Meet our doctors",
     "servicesTitle": "Hospital services",
     "servicesSub": "Consultation, tests and admission under one roof.",
     "facilitiesTitle": "Facilities at the hospital",
@@ -337,7 +337,8 @@
     "groups": {
       "treatment": "Condition",
       "service": "Service",
-      "facility": "Facility"
+      "facility": "Facility",
+      "doctor": "Doctor"
     },
     "familyAlt": "A mother and daughter laughing together on a sofa",
     "ecgAlt": "An ECG printout",
@@ -467,7 +468,7 @@
       "General Medicine",
       "Heart-related care"
     ],
-    "expertiseBody": "Dr. Chavhan sees patients with long-term conditions such as diabetes and high blood pressure, and with illnesses that need hospital care.",
+    "expertiseBody": "Dr. Pavan Chavhan sees patients with long-term conditions such as diabetes and high blood pressure, and with illnesses that need hospital care.",
     "qualificationsTitle": "Qualifications",
     "qualifications": [
       {
@@ -479,8 +480,97 @@
         "desc": "Postgraduate degree in General Medicine"
       }
     ],
-    "consultTitle": "Consult Dr. Chavhan",
+    "consultTitle": "Consult our doctors",
     "consultBody": "Request an appointment online or call the hospital to arrange a visit."
+  },
+  "sachin": {
+    "name": "Dr. Sachin G. Chavhan",
+    "degrees": "BAMS, CCH (Mumbai)",
+    "photoAlt": "Portrait of Dr. Sachin G. Chavhan",
+    "words": [
+      "Dr. Sachin G. Chavhan is a dedicated healthcare professional committed to providing compassionate, holistic and patient-centred healthcare services.",
+      "With a background in Ayurveda, his approach emphasizes holistic well-being, preventive healthcare, healthy lifestyle practices and traditional Ayurvedic principles.",
+      "Dedicated to promoting better health through patient education, appropriate medical care and holistic wellness."
+    ],
+    "motto": "Combining Ayurvedic Wisdom with Compassionate Healthcare.",
+    "tagline": "Your Health, Our Priority!",
+    "focusTitle": "Areas of healthcare focus",
+    "focus": [
+      "General Health Consultation",
+      "Pediatric Healthcare (Child Health and Wellness)",
+      "Ayurvedic Healthcare and Lifestyle Guidance",
+      "Preventive Healthcare",
+      "Nutritional and Dietary Guidance",
+      "Maternal and Child Health Awareness",
+      "Common Health Conditions and Patient Education"
+    ],
+    "qualifications": [
+      {
+        "name": "BAMS",
+        "desc": "Bachelor of Ayurvedic Medicine and Surgery"
+      },
+      {
+        "name": "CCH (Mumbai)"
+      }
+    ]
+  },
+  "ketan": {
+    "name": "Dr. Ketan S. Rathod",
+    "degrees": "BAMS, CCH, CSD (Mumbai)",
+    "photoAlt": "Portrait of Dr. Ketan S. Rathod",
+    "words": [
+      "I am Dr. Ketan S. Rathod, a dedicated healthcare professional committed to providing quality and compassionate healthcare.",
+      "I focus on patient-centered care, accurate diagnosis, personalized treatment, and overall health and wellness.",
+      "My goal is to provide comprehensive healthcare with dedication, honesty, and compassion."
+    ],
+    "motto": "Dedicated to Healing, Committed to Caring.",
+    "focusTitle": "My areas of interest",
+    "focus": [
+      "General Medicine",
+      "Pediatrics (Child Healthcare)",
+      "Dermatology",
+      "Skin Care",
+      "Cosmetic Treatments"
+    ],
+    "qualifications": [
+      {
+        "name": "BAMS",
+        "desc": "Bachelor of Ayurvedic Medicine and Surgery"
+      },
+      {
+        "name": "CCH"
+      },
+      {
+        "name": "CSD (Mumbai)"
+      }
+    ]
+  },
+  "harshad": {
+    "name": "Dr. Harshad Kadam",
+    "degrees": "BAMS, CCH (MUHS, Nashik)",
+    "photoAlt": "Portrait of Dr. Harshad Kadam",
+    "words": [
+      "Dr. Harshad Kadam is a dedicated medical professional holding a BAMS and CCH from MUHS, Nashik (2024), with over three years of experience in ICU and emergency management and five years overall in the medical profession.",
+      "He currently serves as an Assistant Doctor at Shinde Neuro Hospital, managing critical seizure and alcohol withdrawal patients alongside neuropsychiatric conditions such as headaches, sleep disorders, multiple sclerosis, epilepsy, neuropathic pain, dementia, and Parkinson’s disease.",
+      "Skilled in medical procedures and emergency care."
+    ],
+    "focusTitle": "Previous experience",
+    "focus": [
+      "Junior Resident, Irwin Hospital, Amravati: broad multi-specialty clinical exposure covering the AYUSH department, medicine, casualty, orthopedics, dermatology, ICU, and ophthalmology",
+      "RMO, surgical care, Malani Surgical Hospital",
+      "RMO, NICU management, Chilkar Pediatric Hospital",
+      "RMO, medicine, Padmini Hospital, Pusad"
+    ],
+    "qualifications": [
+      {
+        "name": "BAMS",
+        "desc": "Bachelor of Ayurvedic Medicine and Surgery"
+      },
+      {
+        "name": "CCH",
+        "desc": "MUHS, Nashik (2024)"
+      }
+    ]
   },
   "servicesPage": {
     "title": "Medical services and facilities",
@@ -535,8 +625,8 @@
       "desc": "Learn about Dwarka Rugnalay in Pusad, Yavatmal, its founder and director Dr. Pavan Vishnu Chavhan, and its patient-centered approach to care."
     },
     "doctor": {
-      "title": "Dr. Pavan Vishnu Chavhan | General Physician in Pusad",
-      "desc": "Profile of Dr. Pavan Vishnu Chavhan, MBBS, MD (General Medicine), Founder and Director of Dwarka Rugnalay, Pusad."
+      "title": "Our Doctors | Dwarka Rugnalay, Pusad",
+      "desc": "Meet the doctors at Dwarka Rugnalay, Pusad: Dr. Pavan Vishnu Chavhan, Dr. Sachin G. Chavhan, Dr. Ketan S. Rathod and Dr. Harshad Kadam."
     },
     "services": {
       "title": "Medical Services, ICU and ECG in Pusad | Dwarka Rugnalay",
@@ -548,7 +638,7 @@
     },
     "appointment": {
       "title": "Book an Appointment | Doctor in Pusad | Dwarka Rugnalay",
-      "desc": "Request an appointment with Dr. Pavan Vishnu Chavhan at Dwarka Rugnalay, Pusad. The hospital will contact you to confirm the time."
+      "desc": "Request an appointment with a doctor at Dwarka Rugnalay, Pusad. The hospital will contact you to confirm the time."
     },
     "contact": {
       "title": "Contact Dwarka Rugnalay | Hospital in Pusad, Yavatmal",

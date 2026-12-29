@@ -4,13 +4,13 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { Finder, type FinderItem } from "@/components/Finder";
 import { facilityIcons, treatmentIcons, WhatsAppIcon, whyIcons } from "@/components/Icons";
-import { ContactBand, FacilityTiles } from "@/components/sections";
+import { ContactBand, FacilityTiles, OtherDoctorCards } from "@/components/sections";
 import { ServiceStage } from "@/components/ServiceStage";
 import { BookButton, CallButton, DoctorCutout, MoreLink, order, Pending, Pulse, SectionHead, Words } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsApp";
 import { getList, getT } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/routes";
-import { directionsHref, facilityIds, ongoingIds, serviceIds, showWhatsapp, site, telHref, treatmentAnchors, treatmentIds, urgentIds, whyIds, type ServiceId } from "@/lib/site";
+import { directionsHref, facilityIds, ongoingIds, otherDoctors, serviceIds, showWhatsapp, site, telHref, treatmentAnchors, treatmentIds, urgentIds, whyIds, type ServiceId } from "@/lib/site";
 
 /** Stock photographs. Rooms get none, because a stock room would look like the hospital's own. */
 const servicePhotos: Partial<Record<ServiceId, { src: string; alt: string; position?: string }>> = {
@@ -27,6 +27,8 @@ function finderItems(locale: Locale): FinderItem[] {
       label: t(`treatments.${id}.name`), group: t("home.groups.treatment"), href: href(locale, "treatments", treatmentAnchors[id]),
       words: [t(`treatments.${id}.desc`), ...getList(locale, `treatments.${id}.signs`)].join(" "),
     })),
+    { label: t("doctor.name"), group: t("home.groups.doctor"), href: href(locale, "doctor"), words: [t("doctor.degrees"), ...getList(locale, "profile.expertise")].join(" ") },
+    ...otherDoctors.map(({ id, anchor }) => ({ label: t(`${id}.name`), group: t("home.groups.doctor"), href: href(locale, "doctor", anchor), words: [t(`${id}.degrees`), ...getList(locale, `${id}.focus`)].join(" ") })),
     ...serviceIds.map((id) => ({ label: t(`services.${id}.name`), group: t("home.groups.service"), href: href(locale, "services"), words: t(`services.${id}.desc`) })),
     ...facilityIds.map((id) => ({ label: t(`facilities.${id}.name`), group: t("home.groups.facility"), href: href(locale, "services"), words: t(`facilities.${id}.desc`) })),
   ];
@@ -152,6 +154,10 @@ export function HomePage({ locale }: { locale: Locale }) {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="section bg-mist">
+        <OtherDoctorCards locale={locale} />
       </section>
 
       <section className="section">

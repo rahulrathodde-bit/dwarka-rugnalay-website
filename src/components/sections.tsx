@@ -1,9 +1,11 @@
-import { Phone, TriangleAlert } from "lucide-react";
+import { Check, GraduationCap, Phone, TriangleAlert } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
 import { getList, getT } from "@/lib/i18n";
-import type { Locale } from "@/lib/routes";
-import { otherTelHref, site, telHref, type FacilityId } from "@/lib/site";
+import { href, type Locale } from "@/lib/routes";
+import { otherDoctors, otherTelHref, site, telHref, type FacilityId, type OtherDoctorEntry } from "@/lib/site";
 import { facilityIcons } from "./Icons";
-import { BookButton, DirectionsButton, MapPanel, order, Pulse, Words } from "./ui";
+import { BookButton, CallButton, DirectionsButton, MapPanel, order, Pending, Pulse, Words } from "./ui";
 
 export function EmergencyNote({ locale }: { locale: Locale }) {
   return (
@@ -24,6 +26,71 @@ export function DoctorWords({ locale }: { locale: Locale }) {
         <figcaption className="mt-2">{t("doctor.mottoLabel")}</figcaption>
       </figure>
       {getList(locale, "doctor.words").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+    </div>
+  );
+}
+
+/** A doctor below the founder, with the text supplied by the hospital. */
+export function OtherDoctor({ locale, doctor }: { locale: Locale; doctor: OtherDoctorEntry }) {
+  const t = getT(locale);
+  const { id, photo } = doctor;
+  const words = getList(locale, `${id}.words`);
+  return (
+    <div className="grid gap-10 md:grid-cols-[2fr_3fr] md:gap-12 lg:grid-cols-[5fr_7fr] lg:gap-24">
+      <div data-reveal="" className="md:sticky md:top-28 md:self-start">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-card bg-mint">
+          <Image src={photo} alt={t(`${id}.photoAlt`)} fill sizes="(min-width: 1024px) 500px, (min-width: 768px) 40vw, 100vw" className="object-cover object-[52%_0%]" />
+        </div>
+      </div>
+      <div>
+        <h2 data-reveal="words"><Words text={t(`${id}.name`)} /></h2>
+        <p data-reveal="" className="mt-4 text-xl font-semibold text-green">{t(`${id}.degrees`)}</p>
+        <div data-reveal="" className="mt-7 space-y-5 text-lg text-muted">
+          <p className="text-2xl leading-snug text-deep">{words[0]}</p>
+          {words.slice(1).map((paragraph, index) => <p key={paragraph}>{paragraph}{id === "harshad" && index === 0 && <Pending locale={locale} fact="harshadPost" />}</p>)}
+        </div>
+            {id !== "harshad" && <blockquote data-reveal="" className="mt-10 text-3xl leading-tight font-medium tracking-tight text-balance text-green md:text-4xl">“{t(`${id}.motto`)}”</blockquote>}
+            <h3 data-reveal="" className="mt-14 text-2xl font-medium tracking-tight text-deep">{t(`${id}.focusTitle`)}</h3>
+            <ul className="mt-5 border-t border-line text-lg">
+              {getList(locale, `${id}.focus`).map((item) => (
+                <li key={item} data-reveal="" className="flex gap-4 border-b border-line py-4"><Check size={22} strokeWidth={1.8} className="mt-1 flex-none text-green" aria-hidden /> {item}</li>
+              ))}
+            </ul>
+            <h3 data-reveal="" className="mt-14 text-2xl font-medium tracking-tight text-deep">{t("profile.qualificationsTitle")}</h3>
+            <ul data-reveal="" className="mt-5 space-y-5">
+              {getList<{ name: string; desc?: string }>(locale, `${id}.qualifications`).map((item) => (
+                <li key={item.name} className="flex gap-4">
+                  <GraduationCap size={26} strokeWidth={1.6} className="mt-0.5 flex-none text-green" aria-hidden />
+                  <span><span className="block font-semibold">{item.name}</span>{item.desc && <span className="text-muted">{item.desc}</span>}</span>
+                </li>
+              ))}
+            </ul>
+            {id === "sachin" && <p data-reveal="" className="mt-12 text-xl font-semibold text-deep">{t("sachin.tagline")}</p>}
+        <div data-reveal="" className="mt-9 flex flex-wrap gap-3">
+          <BookButton locale={locale} />
+          <CallButton locale={locale} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** The same doctors on the homepage: portrait, degrees and one paragraph each. */
+export function OtherDoctorCards({ locale }: { locale: Locale }) {
+  const t = getT(locale);
+  return (
+    <div className="swipe flex snap-x snap-mandatory scroll-px-[clamp(1.125rem,4vw,2.5rem)] gap-5 overflow-x-auto px-[clamp(1.125rem,4vw,2.5rem)] lg:mx-auto lg:grid lg:max-w-(--container-page) lg:grid-cols-3 lg:gap-10 lg:overflow-visible">
+      {otherDoctors.map(({ id, anchor, photo }) => (
+        <article key={id} className="flex w-[80%] flex-none snap-start flex-col items-start sm:w-[45%] lg:w-auto">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-card bg-mint">
+            <Image src={photo} alt={t(`${id}.photoAlt`)} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 45vw, 80vw" className="object-cover object-[52%_0%]" />
+          </div>
+          <h3 className="mt-7 text-3xl font-medium tracking-tight text-deep">{t(`${id}.name`)}</h3>
+          <p className="mt-2 text-lg font-semibold text-green">{t(`${id}.degrees`)}</p>
+          <p className="mt-4 mb-6 text-lg text-muted">{getList(locale, `${id}.words`)[0]}</p>
+          <Link href={href(locale, "doctor", anchor)} className="btn btn-line mt-auto" aria-label={`${t("ui.cta.profile")}: ${t(`${id}.name`)}`}>{t("ui.cta.profile")}</Link>
+        </article>
+      ))}
     </div>
   );
 }

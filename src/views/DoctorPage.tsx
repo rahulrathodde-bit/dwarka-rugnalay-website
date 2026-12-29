@@ -1,9 +1,9 @@
-import { GraduationCap, HeartPulse, MapPin, Phone, Stethoscope } from "lucide-react";
-import { CtaBand, DoctorWords, EmailLine, OtherPhone } from "@/components/sections";
+import { ArrowDown, GraduationCap, HeartPulse, MapPin, Phone, Stethoscope } from "lucide-react";
+import { CtaBand, DoctorWords, EmailLine, OtherPhone, OtherDoctor } from "@/components/sections";
 import { BookButton, Breadcrumb, DoctorCutout, order, Pending, Pulse, TileIcon, Words } from "@/components/ui";
 import { getList, getT } from "@/lib/i18n";
 import type { Locale } from "@/lib/routes";
-import { site, telHref } from "@/lib/site";
+import { otherDoctors, site, telHref } from "@/lib/site";
 
 export function DoctorPage({ locale }: { locale: Locale }) {
   const t = getT(locale);
@@ -30,6 +30,16 @@ export function DoctorPage({ locale }: { locale: Locale }) {
           </div>
         </div>
       </section>
+
+      <nav aria-label={t("ui.nav.doctor")} className="border-b border-line">
+        <ul className="wrap flex flex-col py-3 sm:flex-row sm:flex-wrap sm:gap-x-10">
+          {otherDoctors.map(({ id, anchor }) => (
+            <li key={id}>
+              <a href={`#${anchor}`} className="flex min-h-12 items-center gap-2 text-lg font-semibold text-green underline-offset-4 hover:underline">{t(`${id}.name`)} <ArrowDown size={18} aria-hidden /></a>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       <section className="section">
         <div className="wrap grid gap-12 lg:grid-cols-[1.6fr_1fr] lg:gap-20">
@@ -89,6 +99,12 @@ export function DoctorPage({ locale }: { locale: Locale }) {
           </aside>
         </div>
       </section>
+
+      {otherDoctors.map((doctor, index) => (
+        <section key={doctor.id} id={doctor.anchor} className={`section scroll-mt-16 ${index % 2 ? "" : "bg-mist"}`}>
+          <div className="wrap"><OtherDoctor locale={locale} doctor={doctor} /></div>
+        </section>
+      ))}
 
       <CtaBand locale={locale} title={t("profile.consultTitle")} body={t("profile.consultBody")} />
     </>

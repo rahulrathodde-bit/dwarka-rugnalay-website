@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getList, getT } from "./i18n";
 import { defaultLocale, href, isLocale, locales, type Locale, type PageKey } from "./routes";
-import { confirmed, isLive, site, siteUrl } from "./site";
+import { confirmed, isLive, otherDoctors, site, siteUrl } from "./site";
 
 export const absolute = (locale: Locale, page: PageKey) => {
   const path = href(locale, page);
@@ -89,6 +89,23 @@ export function StructuredData({ locale, page }: { locale: Locale; page: PageKey
       ...(site.doctorPhoto && { image: siteUrl + site.doctorPhoto }),
     },
   ];
+  if (page === "home" || page === "doctor")
+    for (const { id, anchor, photo, latinName } of otherDoctors)
+      graph.push({
+        "@type": "Person",
+        "@id": `${siteUrl}/#${anchor}`,
+        name: t(`${id}.name`),
+        alternateName: latinName,
+        description: getList(locale, `${id}.words`)[0],
+        url: siteUrl + href(locale, "doctor", anchor),
+        image: siteUrl + photo,
+        affiliation: { "@id": hospitalId },
+        ...(id !== "harshad" && { knowsAbout: getList(locale, `${id}.focus`) }), // there it lists earlier posts
+        hasCredential: getList<{ name: string }>(locale, `${id}.qualifications`).map(({ name }) => ({
+          "@type": "EducationalOccupationalCredential",
+          name,
+        })),
+      });
   if (page === "home")
     graph.push({ "@type": "WebSite", url: absolute(locale, "home"), name: t("hospital.name"), inLanguage: `${locale}-IN`, publisher: { "@id": hospitalId } });
   else

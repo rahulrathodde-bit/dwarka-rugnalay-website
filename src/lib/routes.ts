@@ -10,7 +10,7 @@ export const isLocale = (value: string): value is Locale => (locales as readonly
 export const slugs = {
   home: "",
   about: "about",
-  doctor: "dr-pavan-vishnu-chavhan",
+  doctor: "our-doctors",
   services: "medical-services",
   treatments: "treatments",
   appointment: "book-appointment",

@@ -47,6 +47,7 @@ docs/                    launch checklist, database table, Google Sheets script
 |---|---|
 | Any text | the same key in all three files in `src/locales/` (`npm test` finds a missing one) |
 | Phone or WhatsApp number | `src/lib/site.ts` (also `seo.contact.desc` in the three locale files) |
+| Other doctors | `otherDoctors` in `src/lib/site.ts` (order, photo) and the entries `sachin`, `ketan` and `harshad` in the locale files |
 | Doctor's photo | `public/images/dr-chavhan-cutout.webp` (the same portrait with the background removed, transparent, about 1200 × 1330 pixels) and `dr-pavan-vishnu-chavhan.jpg` (search engines) |
 | Map | `NEXT_PUBLIC_MAP_EMBED_URL` and `NEXT_PUBLIC_MAP_PLACE_URL` |
 | Colours | `@theme` in `src/app/globals.css` |

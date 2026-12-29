@@ -20,6 +20,8 @@ export const confirmed = {
   heartWording: false,
   registration: false,
   meningitis: false,
+  /** Dr. Kadam's present post at another hospital, see docs. */
+  harshadPost: false,
 };
 export type Fact = keyof typeof confirmed;
 
@@ -46,6 +48,14 @@ export const site = {
   /** Exact place link, given 2026-12-27. Every directions button opens it. */
   mapPlaceUrl: process.env.NEXT_PUBLIC_MAP_PLACE_URL || "https://goo.gl/maps/XrwizsCgZnt8QSw66?g_st=ac",
 };
+
+/** Doctors shown below the founder, in this order. `id` is the key in the locale files, `anchor` the place on the doctors page. */
+export const otherDoctors = [
+  { id: "sachin", anchor: "dr-sachin-g-chavhan", photo: "/images/dr-sachin-g-chavhan.jpg", latinName: "Dr. Sachin G. Chavhan" },
+  { id: "ketan", anchor: "dr-ketan-s-rathod", photo: "/images/dr-ketan-s-rathod.jpg", latinName: "Dr. Ketan S. Rathod" },
+  { id: "harshad", anchor: "dr-harshad-kadam", photo: "/images/dr-harshad-kadam.jpg", latinName: "Dr. Harshad Kadam" },
+] as const;
+export type OtherDoctorEntry = (typeof otherDoctors)[number];
 
 export const telHref = `tel:${site.phone}`;
 export const otherTelHref = `tel:${site.otherPhone}`;

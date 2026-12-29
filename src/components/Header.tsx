@@ -68,7 +68,7 @@ export function Header({ locale }: { locale: Locale }) {
             {links.map((key) => (
               <li key={key}>
                 <Link href={href(locale, key)} aria-current={page === key ? "page" : undefined}
-                  className="relative block px-3 py-2 text-base xl:max-[90rem]:px-2 font-medium whitespace-nowrap text-ink transition-colors after:absolute after:inset-x-3 xl:max-[90rem]:after:inset-x-2 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-gold after:transition-transform after:duration-500 after:ease-calm hover:text-green hover:after:scale-x-100 aria-[current=page]:text-green aria-[current=page]:after:scale-x-100">
+                  className="relative block px-2.5 py-2 text-base xl:max-[90rem]:px-2 font-medium whitespace-nowrap text-ink transition-colors after:absolute after:inset-x-2.5 xl:max-[90rem]:after:inset-x-2 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-gold after:transition-transform after:duration-500 after:ease-calm hover:text-green hover:after:scale-x-100 aria-[current=page]:text-green aria-[current=page]:after:scale-x-100">
                   {t(`ui.nav.${key}`)}
                 </Link>
               </li>
