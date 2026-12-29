@@ -28,7 +28,7 @@ export const site = {
   otherPhone: "+919822444355",
   otherPhoneDisplay: "98224 44355",
   /** Shown with the contact details, 2026-12-25. */
-  email: "dwarkarugnalay@gmail.com",
+  email: "dwarkarugnalaypusad@gmail.com",
   /** Patients choose either number, and both receive every enquiry alert. `number` has no "+". */
   whatsapp: [
     { number: "919309830092", display: "93098 30092" },
