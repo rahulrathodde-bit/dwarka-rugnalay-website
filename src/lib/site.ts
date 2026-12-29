@@ -18,7 +18,7 @@ export const siteUrl = (
 export const confirmed = {
   whatsapp: true,
   heartWording: false,
-  registration: false,
+  registration: true,
   meningitis: false,
   /** Dr. Kadam's present post at another hospital, see docs. */
   harshadPost: false,
