@@ -209,7 +209,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       <section>
         <div className="flex flex-col overflow-hidden bg-mist lg:grid lg:min-h-[32rem] lg:grid-cols-[1fr_1.3fr] xl:min-h-[min(42rem,100svh)]">
           <div className="grow relative aspect-[4/3] overflow-hidden sm:aspect-[2/1] lg:order-2 lg:aspect-auto">
-            <Image src="/images/indian-family.jpg" alt={t("home.familyAlt")} fill sizes="(min-width: 1024px) 57vw, 100vw" className="drift object-cover object-[62%_20%]" />
+            <Image src="/images/traditional-family.jpg" alt={t("home.familyAlt")} fill sizes="(min-width: 1024px) 57vw, 100vw" className="drift object-cover object-[50%_12%]" />
           </div>
           <div className="edge flex flex-col justify-center py-12 lg:pr-14">
             <h2 data-reveal="words"><Words text={t("home.whyTitle")} /></h2>

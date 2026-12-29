@@ -140,7 +140,7 @@ verify, and submit `/sitemap.xml`. For local search, a verified Google Business 
 The hospital logo was cropped from the supplied screenshot and not altered. Dr. Chavhan's portrait is the supplied
 photograph with its background removed; the person was not altered. Other photographs are from Unsplash (free licence):
 the consultation by Vitaly Gariev, patient monitor by Jair Lázaro, ECG by Joachim Schnürle, blood pressure monitor by
-Mockup Graphics, family in Bangalore by Anil Sharma (cropped). None shows a building, a room
+Mockup Graphics, family in traditional clothes by CR (@cr029). None shows a building, a room
 or another doctor's face, and the footer says that they are illustrative. Real photographs of the hospital would be the
 best replacement.
 
