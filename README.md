@@ -59,7 +59,7 @@ from page to page, can be shared as a link, and is indexed separately by search 
 
 ## Review and live stages
 
-By default the site is in the review stage: it shows "To be confirmed" marks and asks search engines to stay away.
+By default the site is in the review stage: it shows a thin bar at the top and asks search engines to stay away.
 Set `NEXT_PUBLIC_SITE_STAGE=live` to end that. In the live stage the WhatsApp buttons appear only when
 `confirmed.whatsapp` is `true` in `src/lib/site.ts`.
 
@@ -140,7 +140,7 @@ verify, and submit `/sitemap.xml`. For local search, a verified Google Business 
 The hospital logo was cropped from the supplied screenshot and not altered. Dr. Chavhan's portrait is the supplied
 photograph with its background removed; the person was not altered. Other photographs are from Unsplash (free licence):
 the consultation by Vitaly Gariev, patient monitor by Jair Lázaro, ECG by Joachim Schnürle, blood pressure monitor by
-Mockup Graphics, mother and daughter by Vivek Kumar. None shows a building, a room
+Mockup Graphics, family in Bangalore by Anil Sharma (cropped). None shows a building, a room
 or another doctor's face, and the footer says that they are illustrative. Real photographs of the hospital would be the
 best replacement.
 

@@ -5,7 +5,7 @@ import { getList, getT } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/routes";
 import { otherDoctors, otherTelHref, site, telHref, type FacilityId, type OtherDoctorEntry } from "@/lib/site";
 import { facilityIcons } from "./Icons";
-import { BookButton, CallButton, DirectionsButton, MapPanel, order, Pending, Pulse, Words } from "./ui";
+import { BookButton, CallButton, DirectionsButton, MapPanel, order, Pulse, Words } from "./ui";
 
 export function EmergencyNote({ locale }: { locale: Locale }) {
   return (
@@ -47,7 +47,7 @@ export function OtherDoctor({ locale, doctor }: { locale: Locale; doctor: OtherD
         <p data-reveal="" className="mt-4 text-xl font-semibold text-green">{t(`${id}.degrees`)}</p>
         <div data-reveal="" className="mt-7 space-y-5 text-lg text-muted">
           <p className="text-2xl leading-snug text-deep">{words[0]}</p>
-          {words.slice(1).map((paragraph, index) => <p key={paragraph}>{paragraph}{id === "harshad" && index === 0 && <Pending locale={locale} fact="harshadPost" />}</p>)}
+          {words.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
             {id !== "harshad" && <blockquote data-reveal="" className="mt-10 text-3xl leading-tight font-medium tracking-tight text-balance text-green md:text-4xl">“{t(`${id}.motto`)}”</blockquote>}
             <h3 data-reveal="" className="mt-14 text-2xl font-medium tracking-tight text-deep">{t(`${id}.focusTitle`)}</h3>

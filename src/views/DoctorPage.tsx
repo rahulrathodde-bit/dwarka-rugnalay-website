@@ -1,7 +1,7 @@
 import { ArrowDown, GraduationCap, HeartPulse, MapPin, Phone, Stethoscope } from "lucide-react";
 import { treatmentIcons } from "@/components/Icons";
 import { CtaBand, DoctorWords, EmailLine, OtherPhone, OtherDoctor } from "@/components/sections";
-import { BookButton, Breadcrumb, DoctorCutout, order, Pending, Pulse, TileIcon, Words } from "@/components/ui";
+import { BookButton, Breadcrumb, DoctorCutout, order, Pulse, TileIcon, Words } from "@/components/ui";
 import { getList, getT } from "@/lib/i18n";
 import type { Locale } from "@/lib/routes";
 import { otherDoctors, site, telHref } from "@/lib/site";
@@ -65,7 +65,7 @@ export function DoctorPage({ locale }: { locale: Locale }) {
                 {expertise.map((item, index) => (
                   <li key={item} className="flex items-center gap-4 rounded-card bg-mist p-5 text-lg font-semibold">
                     <TileIcon tone="white" icon={[Stethoscope, HeartPulse, treatmentIcons.kidney, treatmentIcons.liver][index]} />
-                    <span>{item}{index === 1 && <Pending locale={locale} fact="heartWording" />}</span>
+                    <span>{item}</span>
                   </li>
                 ))}
               </ul>
@@ -86,7 +86,7 @@ export function DoctorPage({ locale }: { locale: Locale }) {
               </ul>
               <p className="mt-6 border-t border-green/20 pt-5">
                 <span className="text-muted">{t("doctor.regLabel")}</span><br />
-                <span className="font-semibold">{site.registration}</span><Pending locale={locale} fact="registration" />
+                <span className="font-semibold">{site.registration}</span>
               </p>
             </div>
             <div className="rounded-card bg-mist p-7">

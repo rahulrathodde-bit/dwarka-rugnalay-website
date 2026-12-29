@@ -6,7 +6,7 @@ import { Finder, type FinderItem } from "@/components/Finder";
 import { facilityIcons, treatmentIcons, WhatsAppIcon, whyIcons } from "@/components/Icons";
 import { ContactBand, FacilityTiles, OtherDoctorCards } from "@/components/sections";
 import { ServiceStage } from "@/components/ServiceStage";
-import { BookButton, CallButton, DoctorCutout, MoreLink, order, Pending, Pulse, SectionHead, Words } from "@/components/ui";
+import { BookButton, CallButton, DoctorCutout, MoreLink, order, Pulse, SectionHead, Words } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsApp";
 import { getList, getT } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/routes";
@@ -78,7 +78,7 @@ export function HomePage({ locale }: { locale: Locale }) {
           <ul className="mt-10 grid grid-cols-2 border-t border-line lg:mt-14 lg:grid-cols-4">
             <Task icon={<CalendarCheck size={30} strokeWidth={1.4} aria-hidden />} to={href(locale, "appointment")} label={t("ui.nav.appointment")} note={t("home.quick.book")} />
             <Task icon={<Phone size={30} strokeWidth={1.4} aria-hidden />} to={telHref} label={t("ui.cta.call")} note={site.phoneDisplay} />
-            {showWhatsapp && <Task icon={<WhatsAppIcon size={30} />} to="whatsapp" label={t("ui.cta.whatsapp")} note={t("home.quick.whatsapp")} flag={<Pending locale={locale} fact="whatsapp" />} />}
+            {showWhatsapp && <Task icon={<WhatsAppIcon size={30} />} to="whatsapp" label={t("ui.cta.whatsapp")} note={t("home.quick.whatsapp")} />}
             <Task icon={<MapPin size={30} strokeWidth={1.4} aria-hidden />} to={directionsHref} label={t("ui.cta.directions")} note={t("home.quick.directions")} />
           </ul>
         </div>
@@ -103,7 +103,7 @@ export function HomePage({ locale }: { locale: Locale }) {
             {serviceIds.map((id) => (
               <li key={id} className="w-[78vw] max-w-sm snap-start">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-card bg-sky"><ServicePicture id={id} locale={locale} sizes="(min-width: 480px) 384px, 78vw" /></div>
-                <h3 className="mt-5 text-2xl font-medium tracking-tight text-deep">{t(`services.${id}.name`)}{id === "heart" && <Pending locale={locale} fact="heartWording" />}</h3>
+                <h3 className="mt-5 text-2xl font-medium tracking-tight text-deep">{t(`services.${id}.name`)}</h3>
                 <p className="mt-1.5 text-muted">{t(`services.${id}.desc`)}</p>
               </li>
             ))}
@@ -115,7 +115,7 @@ export function HomePage({ locale }: { locale: Locale }) {
           text: (
             <div className="border-l-2 border-line pl-10 transition-colors duration-700 group-data-active:border-gold">
               <h3 className="text-[clamp(2rem,1rem+2vw,3.25rem)] leading-[1.12] font-medium tracking-[-0.035em] text-muted transition-colors duration-700 group-data-active:text-deep [:lang(hi)_&]:leading-[1.35] [:lang(hi)_&]:tracking-normal [:lang(mr)_&]:leading-[1.35] [:lang(mr)_&]:tracking-normal">
-                {t(`services.${id}.name`)}{id === "heart" && <Pending locale={locale} fact="heartWording" />}
+                {t(`services.${id}.name`)}
               </h3>
               <p className="mt-4 max-w-md text-xl text-muted">{t(`services.${id}.desc`)}</p>
             </div>
@@ -137,10 +137,10 @@ export function HomePage({ locale }: { locale: Locale }) {
               <h2 className="mt-2 text-white">{t("doctor.name")}</h2>
               <p className="mt-4 text-lg text-white/90">{t("doctor.role")}</p>
               <dl className="mt-8 space-y-4">
-                {[[t("profile.qualificationsTitle"), t("doctor.degrees")], [t("doctor.regLabel"), site.registration]].map(([name, value], index) => (
+                {[[t("profile.qualificationsTitle"), t("doctor.degrees")], [t("doctor.regLabel"), site.registration]].map(([name, value]) => (
                   <div key={name}>
                     <dt className="text-[0.9375rem] text-white/75">{name}</dt>
-                    <dd className="text-lg font-semibold">{value}{index === 1 && <Pending locale={locale} fact="registration" />}</dd>
+                    <dd className="text-lg font-semibold">{value}</dd>
                   </div>
                 ))}
               </dl>
@@ -207,15 +207,13 @@ export function HomePage({ locale }: { locale: Locale }) {
       </section>
 
       <section>
-        <div className="relative flex flex-col overflow-hidden bg-mist lg:min-h-[min(54rem,100svh)] lg:justify-center">
-          <div className="grow relative aspect-[4/3] overflow-hidden sm:aspect-[2/1] lg:absolute lg:inset-0 lg:aspect-auto">
-            <Image src="/images/family.jpg" alt={t("home.familyAlt")} fill sizes="100vw" className="drift object-cover object-[78%_40%]" />
+        <div className="flex flex-col overflow-hidden bg-mist lg:grid lg:min-h-[32rem] lg:grid-cols-[1fr_1.3fr] xl:min-h-[min(42rem,100svh)]">
+          <div className="grow relative aspect-[4/3] overflow-hidden sm:aspect-[2/1] lg:order-2 lg:aspect-auto">
+            <Image src="/images/indian-family.jpg" alt={t("home.familyAlt")} fill sizes="(min-width: 1024px) 57vw, 100vw" className="drift object-cover object-[62%_20%]" />
           </div>
-          <div className="wrap relative py-12">
-            <div className="lg:max-w-[36rem]">
-              <h2 data-reveal="words"><Words text={t("home.whyTitle")} /></h2>
-              <p data-reveal="" className="mt-6 text-xl text-muted lg:text-ink">{t("home.whySub")}</p>
-            </div>
+          <div className="edge flex flex-col justify-center py-12 lg:pr-14">
+            <h2 data-reveal="words"><Words text={t("home.whyTitle")} /></h2>
+            <p data-reveal="" className="mt-6 max-w-xl text-xl text-muted">{t("home.whySub")}</p>
           </div>
         </div>
         <ul className="wrap grid gap-x-8 gap-y-9 pt-16 sm:grid-cols-2 lg:grid-cols-5 lg:pt-24">
@@ -278,13 +276,13 @@ function ServicePicture({ id, locale, sizes }: { id: ServiceId; locale: Locale; 
   );
 }
 
-function Task({ icon, to, label, note, flag }: { icon: ReactNode; to: string; label: string; note: string; flag?: ReactNode }) {
+function Task({ icon, to, label, note }: { icon: ReactNode; to: string; label: string; note: string }) {
   const className = "fill group flex h-full flex-col gap-6 px-1 py-7 lg:px-6 lg:py-9";
   const content = (
     <>
       <span className="flex items-start justify-between text-green">{icon}<ArrowUpRight size={22} strokeWidth={1.6} className="transition-transform duration-500 ease-calm group-hover:rotate-45" aria-hidden /></span>
       <span>
-        <span className="block text-lg leading-snug font-semibold text-deep md:text-xl">{label}{flag}</span>
+        <span className="block text-lg leading-snug font-semibold text-deep md:text-xl">{label}</span>
         <span className="mt-1 block text-[0.9375rem] leading-snug text-muted">{note}</span>
       </span>
     </>

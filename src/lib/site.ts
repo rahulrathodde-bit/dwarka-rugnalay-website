@@ -4,7 +4,7 @@
  */
 
 /**
- * "review" (default): shows "To be confirmed" marks and tells search engines to stay away.
+ * "review" (default): shows a thin bar at the top and tells search engines to stay away.
  * "live": set NEXT_PUBLIC_SITE_STAGE=live once the hospital has approved the content.
  */
 export const isLive = process.env.NEXT_PUBLIC_SITE_STAGE === "live";
@@ -17,13 +17,8 @@ export const siteUrl = (
 /** Set to true when the hospital confirms the item. */
 export const confirmed = {
   whatsapp: true,
-  heartWording: false,
   registration: true,
-  meningitis: false,
-  /** Dr. Kadam's present post at another hospital, see docs. */
-  harshadPost: false,
 };
-export type Fact = keyof typeof confirmed;
 
 export const site = {
   /** Reception, 2026-12-25. Every call button dials this number. */

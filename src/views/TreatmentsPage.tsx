@@ -1,7 +1,7 @@
 import { Info, TriangleAlert } from "lucide-react";
 import { treatmentIcons } from "@/components/Icons";
 import { CtaBand } from "@/components/sections";
-import { PageHero, Pending, SectionHead, TileIcon, Words } from "@/components/ui";
+import { PageHero, SectionHead, TileIcon, Words } from "@/components/ui";
 import { getList, getT } from "@/lib/i18n";
 import type { Locale } from "@/lib/routes";
 import { ongoingIds, treatmentAnchors, urgentIds, type TreatmentId } from "@/lib/site";
@@ -50,7 +50,7 @@ function Treatment({ id, locale, urgent = false }: { id: TreatmentId; locale: Lo
     <article id={treatmentAnchors[id]} data-reveal="" className={`rounded-card p-6 target:ring-3 target:ring-gold md:p-9 ${urgent ? "bg-white" : "bg-mist"}`}>
       <div className="flex items-center gap-4">
         <TileIcon icon={treatmentIcons[id]} tone={urgent ? "alert" : "white"} />
-        <h3 className="text-2xl font-medium tracking-tight text-deep">{t(`treatments.${id}.name`)}{id === "meningitis" && <Pending locale={locale} fact="meningitis" />}</h3>
+        <h3 className="text-2xl font-medium tracking-tight text-deep">{t(`treatments.${id}.name`)}</h3>
       </div>
       <p className="mt-4 text-muted">{t(`treatments.${id}.desc`)}</p>
       <p className={`mt-5 font-semibold ${urgent ? "text-alert" : "text-green"}`}>{t(listTitle)}</p>

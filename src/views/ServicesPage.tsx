@@ -1,6 +1,6 @@
 import { serviceIcons } from "@/components/Icons";
 import { CtaBand, FacilityTiles } from "@/components/sections";
-import { order, PageHero, Pending, Words } from "@/components/ui";
+import { order, PageHero, Words } from "@/components/ui";
 import { getT } from "@/lib/i18n";
 import type { Locale } from "@/lib/routes";
 import { facilityIds, serviceIds } from "@/lib/site";
@@ -28,7 +28,7 @@ export function ServicesPage({ locale }: { locale: Locale }) {
                 <li key={id} data-reveal="" style={order(index % 2)} className="flex gap-6 border-b border-line py-8 md:gap-9">
                   <Glyph size={40} strokeWidth={1.15} className="flex-none text-green" aria-hidden />
                   <div>
-                    <h3 className="text-2xl font-medium tracking-tight text-deep md:text-3xl">{t(`services.${id}.name`)}{id === "heart" && <Pending locale={locale} fact="heartWording" />}</h3>
+                    <h3 className="text-2xl font-medium tracking-tight text-deep md:text-3xl">{t(`services.${id}.name`)}</h3>
                     <p className="mt-2 text-lg text-muted">{t(`services.${id}.desc`)}</p>
                   </div>
                 </li>

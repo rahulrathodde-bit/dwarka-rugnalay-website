@@ -1,21 +1,11 @@
-import { ArrowRight, CalendarCheck, Clock3, MapPin, Phone } from "lucide-react";
+import { ArrowRight, CalendarCheck, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import { getT } from "@/lib/i18n";
 import { href, type Locale, type PageKey } from "@/lib/routes";
-import { confirmed, directionsHref, isLive, site, telHref, type Fact } from "@/lib/site";
+import { directionsHref, site, telHref } from "@/lib/site";
 import type { Icon } from "./Icons";
-
-/** Marks a fact the hospital still has to confirm. Shown only while the site is under review. */
-export function Pending({ locale, fact }: { locale: Locale; fact?: Fact }) {
-  if (isLive || (fact && confirmed[fact])) return null;
-  return (
-    <span className="ml-1.5 inline-flex translate-y-[-1px] items-center gap-1 rounded-full border border-gold-dark/50 bg-gold-light px-2 py-0.5 align-middle font-sans text-[0.8125rem] leading-snug font-semibold tracking-normal whitespace-nowrap text-ink">
-      <Clock3 size={13} aria-hidden /> {getT(locale)("ui.review.chip")}
-    </span>
-  );
-}
 
 export function BookButton({ locale, className = "btn-green" }: { locale: Locale; className?: string }) {
   return (

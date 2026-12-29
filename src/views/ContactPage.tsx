@@ -2,7 +2,7 @@ import { MapPin } from "lucide-react";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { WhatsAppIcon } from "@/components/Icons";
 import { EmailLine, EmergencyNote, OtherPhone, PhoneLine } from "@/components/sections";
-import { BookButton, CallButton, DirectionsButton, MapPanel, PageHero, Pending, Words } from "@/components/ui";
+import { BookButton, CallButton, DirectionsButton, MapPanel, PageHero, Words } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsApp";
 import { getT } from "@/lib/i18n";
 import type { Locale } from "@/lib/routes";
@@ -23,7 +23,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <CallButton locale={locale} className="btn-green" />
               {showWhatsapp && (
-                <span className="inline-flex items-center"><WhatsAppLink className="btn btn-line"><WhatsAppIcon /> {t("ui.cta.whatsapp")}</WhatsAppLink><Pending locale={locale} fact="whatsapp" /></span>
+                <span className="inline-flex items-center"><WhatsAppLink className="btn btn-line"><WhatsAppIcon /> {t("ui.cta.whatsapp")}</WhatsAppLink></span>
               )}
               <BookButton locale={locale} className="btn-line" />
             </div>

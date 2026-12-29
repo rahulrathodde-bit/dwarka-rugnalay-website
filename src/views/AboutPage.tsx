@@ -1,5 +1,5 @@
 import { CtaBand, DoctorWords, FacilityTiles } from "@/components/sections";
-import { BookButton, DoctorCutout, MoreLink, PageHero, Pending, SectionHead, Words, order } from "@/components/ui";
+import { BookButton, DoctorCutout, MoreLink, PageHero, SectionHead, Words, order } from "@/components/ui";
 import { getList, getT } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/routes";
 import { facilityIds, telHref } from "@/lib/site";
@@ -42,8 +42,8 @@ export function AboutPage({ locale }: { locale: Locale }) {
             <div>
               <h3>{t("profile.expertiseTitle")}</h3>
               <ul className="mt-3 border-t border-line">
-                {expertise.map((item, index) => (
-                  <li key={item} className="border-b border-line py-3">{item}{index === 1 && <Pending locale={locale} fact="heartWording" />}</li>
+                {expertise.map((item) => (
+                  <li key={item} className="border-b border-line py-3">{item}</li>
                 ))}
               </ul>
             </div>
