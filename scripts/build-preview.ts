@@ -35,7 +35,7 @@ async function main() {
   const styles = await postcss([tailwind({ optimize: true })]).process(await readFile(css, "utf8"), { from: css });
   const fonts = `:root{--font-latin:"Manrope";--font-devanagari:"Anek Devanagari"}`;
   await writeFile(path.join(out, "style.css"), styles.css + fonts);
-  for (const image of ["logo.png", "dr-chavhan-cutout.webp", "traditional-family.jpg", "ecg.jpg", "blood-pressure.jpg", "consultation.jpg", "patient-monitor.jpg", "dr-pavan-vishnu-chavhan.jpg", "dr-sachin-g-chavhan.jpg", "dr-ketan-s-rathod.jpg", "dr-harshad-kadam.jpg"])
+  for (const image of ["logo.png", "dr-chavhan-cutout.webp", "three-generations.jpg", "ecg.jpg", "blood-pressure.jpg", "consultation.jpg", "patient-monitor.jpg", "dr-pavan-vishnu-chavhan.jpg", "dr-sachin-g-chavhan.jpg", "dr-ketan-s-rathod.jpg", "dr-harshad-kadam.jpg"])
     await cp(path.join(root, "public/images", image), path.join(out, "images", image));
   await writeFile(
     path.join(out, "index.html"),
