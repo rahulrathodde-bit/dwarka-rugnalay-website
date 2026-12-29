@@ -1,4 +1,5 @@
 import { ArrowDown, GraduationCap, HeartPulse, MapPin, Phone, Stethoscope } from "lucide-react";
+import { treatmentIcons } from "@/components/Icons";
 import { CtaBand, DoctorWords, EmailLine, OtherPhone, OtherDoctor } from "@/components/sections";
 import { BookButton, Breadcrumb, DoctorCutout, order, Pending, Pulse, TileIcon, Words } from "@/components/ui";
 import { getList, getT } from "@/lib/i18n";
@@ -63,7 +64,7 @@ export function DoctorPage({ locale }: { locale: Locale }) {
               <ul className="mt-5 grid gap-4 sm:grid-cols-2">
                 {expertise.map((item, index) => (
                   <li key={item} className="flex items-center gap-4 rounded-card bg-mist p-5 text-lg font-semibold">
-                    <TileIcon tone="white" icon={index ? HeartPulse : Stethoscope} />
+                    <TileIcon tone="white" icon={[Stethoscope, HeartPulse, treatmentIcons.kidney, treatmentIcons.liver][index]} />
                     <span>{item}{index === 1 && <Pending locale={locale} fact="heartWording" />}</span>
                   </li>
                 ))}

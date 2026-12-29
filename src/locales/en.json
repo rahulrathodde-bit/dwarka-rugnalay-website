@@ -466,7 +466,9 @@
     "expertiseTitle": "Medical expertise",
     "expertise": [
       "General Medicine",
-      "Heart-related care"
+      "Heart-related care",
+      "Kidney disease-related care",
+      "Liver disease-related care"
     ],
     "expertiseBody": "Dr. Pavan Chavhan sees patients with long-term conditions such as diabetes and high blood pressure, and with illnesses that need hospital care.",
     "qualificationsTitle": "Qualifications",
