@@ -23,7 +23,7 @@ const pages = Object.values(slugs).filter(Boolean);
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  experimental: { globalNotFound: true },
+  experimental: { globalNotFound: true, turbopackPluginRuntimeStrategy: "workerThreads" },
   images: { formats: ["image/avif", "image/webp"] },
   // English lives at the root ("/about"). Hindi and Marathi use "/hi" and "/mr".
   async rewrites() {
