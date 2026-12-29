@@ -40,8 +40,8 @@ export const site = {
   doctorPhoto: "/images/dr-pavan-vishnu-chavhan.jpg",
   /** Google Maps → Share → Embed a map → the src address. Empty shows the address and a directions button. */
   mapEmbedUrl: process.env.NEXT_PUBLIC_MAP_EMBED_URL ?? "",
-  /** Exact place link, given 2026-12-27. Every directions button opens it. */
-  mapPlaceUrl: process.env.NEXT_PUBLIC_MAP_PLACE_URL || "https://goo.gl/maps/XrwizsCgZnt8QSw66?g_st=ac",
+  /** Exact place link, given 2026-12-29. Every directions button opens it. */
+  mapPlaceUrl: process.env.NEXT_PUBLIC_MAP_PLACE_URL || "https://goo.gl/maps/HTNBZDUo5KrSX3hD6",
 };
 
 /** Doctors shown below the founder, in this order. `id` is the key in the locale files, `anchor` the place on the doctors page. */
